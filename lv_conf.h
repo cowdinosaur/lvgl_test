@@ -32,7 +32,7 @@
 #define LV_MEM_CUSTOM 0
 #if LV_MEM_CUSTOM == 0
     /*Size of the memory available for `lv_mem_alloc()` in bytes (>= 2kB)*/
-    #define LV_MEM_SIZE (32U * 1024U)          /*[bytes]*/
+    #define LV_MEM_SIZE (64U * 1024U)          /*[bytes]*/
 
     /*Set an address for the memory pool instead of allocating it as a normal array. Can be in external SRAM too.*/
     #define LV_MEM_ADR 0     /*0: unused*/
@@ -612,6 +612,35 @@
 
 /*Vector graphic demo*/
 #define LV_USE_DEMO_VECTOR_GRAPHIC  0
+
+/*--------------
+ *   DRIVER API
+ *--------------*/
+
+/*---
+ * Display
+ *---*/
+
+/*Driver for SDL*/
+#define LV_USE_SDL 0
+
+/*Driver for frame buffer*/
+#define LV_USE_FBDEV 0
+
+/*---
+ * Input
+ *---*/
+
+/*Driver for evdev (for Linux input devices) */
+#define LV_USE_EVDEV 0
+
+/*Disable all assembly optimizations for macOS compatibility*/
+#define LV_USE_DRAW_SW_ASM_HELIUM 0
+#define LV_USE_DRAW_SW_ASM_CUSTOM 0
+#define LV_USE_DRAW_SW_ASM_NEON 0
+
+/*SDL configuration*/
+#define LV_SDL_INCLUDE_PATH <SDL2/SDL.h>
 
 /*--END OF LV_CONF_H--*/
 
