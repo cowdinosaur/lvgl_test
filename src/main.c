@@ -3,7 +3,7 @@
 #include <unistd.h>
 #include <SDL2/SDL.h>
 #include "lvgl/lvgl.h"
-#include "app.h"
+#include "demo_showcase.h"
 
 /* Simple display using SDL2 with LVGL v9 API */
 static lv_display_t *disp;
@@ -166,8 +166,8 @@ int main(void)
     /* Create a simple display */
     create_display();
 
-    /* Create the application UI */
-    app_create();
+    /* Create the showcase demo UI */
+    demo_showcase_create();
 
     printf("LVGL application created. Entering main loop...\n");
 

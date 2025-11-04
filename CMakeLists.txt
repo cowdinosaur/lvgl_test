@@ -23,8 +23,8 @@ add_subdirectory(lvgl)
 # Create executable
 add_executable(lvgl_app
     src/main.c
-    src/app.c
-    src/app.h
+    src/demo_showcase.c
+    src/demo_showcase.h
 )
 
 # Include directories
